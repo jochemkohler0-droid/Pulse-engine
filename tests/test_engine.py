@@ -154,7 +154,7 @@ class Engine(unittest.TestCase):
     def test_walk_forward(self):
         from pulse.experiment import walk_forward
         def run(lock):
-            return list(walk_forward(self.panel,self.rules,[((0,60*M),(70*M,125*M))],
+            return list(walk_forward(self.panel,self.rules,[((0,10*M),(70*M,125*M))],
                                      lock,self.root,"test",[Costs()],["cash"]))
         with self.assertRaises(ValueError):
             run(124*M)

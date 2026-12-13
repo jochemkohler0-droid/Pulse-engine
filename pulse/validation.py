@@ -7,7 +7,13 @@ from statistics import mean
 from .data import M, digest
 
 
-def folds(start, validation, locked, width, purge=60*M, embargo=60*M):
+def folds(start, validation, locked, width, purge=None, embargo=None,
+          lookback=60*M, horizon=60*M, holding=30*M, latency=2*M):
+    required = max(lookback, horizon, holding+2*latency)
+    purge = required if purge is None else purge
+    embargo = required if embargo is None else embargo
+    if min(purge, embargo) < required:
+        raise ValueError("Buffer shorter than dependence window")
     if not (start < validation-purge < validation < locked and width > purge and embargo >= 0):
         raise ValueError("Invalid boundaries")
     while validation + width <= locked:

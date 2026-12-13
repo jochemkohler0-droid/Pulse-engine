@@ -3,7 +3,10 @@ import random
 from dataclasses import asdict
 from itertools import product
 
-from .data import digest
+from .data import digest, M
+from .sample import START, DAY
+
+DEV_END = START + 8*DAY
 from .research import features, signals
 from .simulation import simulate
 from .validation import register
@@ -11,7 +14,7 @@ from .validation import register
 
 def compare(panel, rules, bounds, registry, revision, scenarios, variants, seed=7):
     start, end = bounds
-    if any(not start <= t < end for bars in panel.values() for t in bars):
+    if not start < end <= DEV_END or any(not start <= t < end for bars in panel.values() for t in bars):
         raise ValueError("Partition violation")
     fingerprint = digest({k: sorted(v.values()) for k,v in panel.items()})
     times = sorted({t for bars in panel.values() for t in bars})
@@ -36,14 +39,18 @@ def compare(panel, rules, bounds, registry, revision, scenarios, variants, seed=
                     rules={k: asdict(v) for k,v in rules.items()},
                     costs=asdict(cost), slots=slots, variant=variant)
         yield plan, register(registry, plan, lambda: simulate(
-            panel, rules, orders, slots, cost, **options))
+            panel, rules, orders, slots, cost, start=start, end=end, **options))
 
 
 def walk_forward(panel, rules, schedule, locked, registry, revision, scenarios, variants):
     """Fixed grid. Freeze variants before evaluating any validation window."""
-    if any(t >= locked for series in panel.values() for t in series):
+    if locked > DEV_END or any(t >= locked for series in panel.values() for t in series):
         raise ValueError("Locked observations forbidden")
+    last = None
     for train, validation in schedule:
+        if train[1]+60*M > validation[0] or (last and last+60*M > validation[0]):
+            raise ValueError("Insufficient purge or embargo")
+        last = validation[1]
         if train[1] > validation[0] or validation[1] > locked:
             raise ValueError("Invalid split")
         for stage, bounds in (("development", train), ("validation", validation)):
