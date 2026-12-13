@@ -23,3 +23,7 @@ No strategy has been validated.
 Read [pilot findings](REVIEW.md) and [the fixed study design](PHASE2.md).
 These supersede the original simulation defaults. All studied entry policies
 lost money on development data. No independent validation or promotion.
+
+## Phase 3
+
+[Public order book and trade flow pilot](PHASE3.md) with bounded offline replay.
