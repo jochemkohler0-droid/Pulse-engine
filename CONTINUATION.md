@@ -1,0 +1,47 @@
+# Autonomous research record
+
+Keep PR 1 open on research/historical-foundation. Development only. Read
+PROTOCOL.md, FOLLOWUP.md, PHASE3.md and REVIEW.md. Preserve the existing
+branch and registry. Public Bitvavo EUR spot only. No funds, credentials,
+paid services, scheduled Actions, deployment or holdout access.
+
+## Fixed secondary screen
+
+The screen reuses the already explored Phase 2 week. A rolling 60-minute
+cooldown starts with a signal even if it misses. BTC requires six contiguous
+bars. Compression includes the signal bar. Report simulated changes as
+percent of EUR 1000 after dust impairment.
+
+| Screen | Signals | Base entries | Optimistic | Base | Conservative | Extreme |
+|---|---:|---:|---:|---:|---:|---:|
+| Compression breakout |68|41|−3.2080|−4.5858|−6.8683|−3.7336|
+| Reversal |12|5|−1.2992|−1.1447|−1.6610|−1.0264|
+| Relative volume |819|372|−40.2039|−51.8352|−70.6260|−46.0981|
+| BTC lag |5|2|0.0326|0.0060|−0.0379|0.0267|
+
+Two entries and EUR 0.06 simulated base profit with a sign reversal under
+higher costs cannot support a lead/lag claim. Reject promotion of every
+screen. The volume hypothesis loses even after adding back EUR 172.47 in
+base dust marks. The week cannot rule out every strategy. Full results
+in registry/1a66f6c3bc1073b7cea551418c5c2d2c483379f7589db020857db3063df05e6d.
+Local regression suite passed 51 tests.
+
+## Prospective cohort
+
+Use one capture per eligible research run, at most 30 total including the
+first record. Before collecting, verify local cohort files match the remote
+branch. Skip if fewer than six hours since the last attempt. Use
+python -m pulse.capture then python -m pulse.cohort CAPTURE_ID with the
+numeric directory name. Keep the compact cohort JSON in Git. Keep raw pages
+local. The collector uses 16 public calls before retries and about 650 kB
+per capture in the pilot. Record partial or invalid data as rejected.
+Require 45–75 seconds between paired snapshots. Count rejections toward
+the fixed limit. Do not review interim aggregate outcomes.
+
+At 30 records run aggregate on all records. Audit stratum coverage, failures,
+clock drift, temporal dependence, spreads, size sensitivity and unmatched
+groups. Keep results descriptive. Do not assume the small sample supplies
+500 independent trials. Continue bounded development on viable remaining
+hypotheses under the protocol. Without evidence of an exploitable edge do
+not progress to paper trading. Record abandoned ideas and unresolved
+limitations. Never automatically merge, unlock test data or deploy.
