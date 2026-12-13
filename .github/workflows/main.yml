@@ -1,0 +1,71 @@
+name: Pulse Research
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  data-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Validate Bitvavo data access
+        run: |
+          python3 - <<'PY'
+          import json
+          import urllib.request
+          from datetime import datetime, timezone
+
+          base = "https://api.bitvavo.com/v2"
+
+          def fetch(path):
+              with urllib.request.urlopen(
+                  base + path, timeout=30
+              ) as response:
+                  return json.load(response)
+
+          markets = fetch("/markets")
+          eur = [
+              m["market"] for m in markets
+              if m["quote"] == "EUR"
+              and m.get("status") == "trading"
+          ]
+
+          print("PULSE - DATA VALIDATION")
+          print("Active EUR markets:", len(eur))
+
+          if not eur:
+              raise RuntimeError("No active EUR markets")
+
+          for market in ["BTC-EUR", "ETH-EUR", "ICNT-EUR"]:
+              if market not in eur:
+                  print(market, "not available")
+                  continue
+
+              candles = fetch(
+                  f"/{market}/candles?interval=1m&limit=1440"
+              )
+
+              if not candles:
+                  raise RuntimeError(f"No data: {market}")
+
+              timestamps = sorted(int(c[0]) for c in candles)
+              gaps = sum(
+                  b-a != 60000
+                  for a,b in zip(timestamps,timestamps[1:])
+              )
+
+              print("\nMarket:", market)
+              print("Candles:", len(candles))
+              print("Time gaps:", gaps)
+              print("First:", datetime.fromtimestamp(
+                  timestamps[0]/1000, timezone.utc))
+              print("Last:", datetime.fromtimestamp(
+                  timestamps[-1]/1000, timezone.utc))
+
+          print("\nData validation completed.")
+          print("Live trading: DISABLED")
+          PY
