@@ -101,8 +101,10 @@ class Execution(unittest.TestCase):
         qty = self.ledger()["trades"][0][2]
         self.b[19*M] = self.b[19*M]._replace(volume=(qty-.02)*100)
         r = self.ledger()
-        self.assertFalse(r["resolved"])
-        self.assertLess(r["positions"]["A"][0],.05)
+        self.assertTrue(r["resolved"])
+        self.assertLess(r["dust"][0][2],.05)
+        self.assertAlmostEqual(r["cash"],1000+sum(x[-1] for x in r["trades"]))
+        self.assertAlmostEqual(r["cash"],r["marked"])
 
     def test_pending_stop(self):
         self.b[4*M] = self.b[4*M]._replace(low=90)

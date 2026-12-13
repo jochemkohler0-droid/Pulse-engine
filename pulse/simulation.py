@@ -73,6 +73,7 @@ def simulate(panel, rules, orders, slots=1, costs=Costs(), holding=15,
     drawdown = 0.
     groups = groups or {}
     times = sorted({t for series in panel.values() for t in series})
+    dust = []
     stale = retries = 0
     if end is not None:
         times = range(start if start is not None else min(times), end, M)
@@ -103,6 +104,12 @@ def simulate(panel, rules, orders, slots=1, costs=Costs(), holding=15,
                         continue
                 else:
                     missed.append((t, name, "exit"))
+                # Permanently impair unsellable remnants. Never return their value to cash.
+                if qty < rules[name].base_min or qty*bar.close < rules[name].minimum:
+                    dust.append((t,name,qty,qty*bar.close))
+                    del positions[name]
+                    pending.pop(name, None)
+                    continue
             high = max(high, bar.close)
             positions[name] = qty, entry, opened, high
             previous = panel[name].get(t-5*M)
@@ -138,7 +145,7 @@ def simulate(panel, rules, orders, slots=1, costs=Costs(), holding=15,
     for t, batch in orders.items():
         if t+costs.latency*M not in seen:
             missed.extend((t+costs.latency*M,k,"missing") for k,_ in batch)
-    return dict(stale_minutes=stale, exit_gaps=retries,
+    return dict(dust=dust, stale_minutes=stale, exit_gaps=retries,
                 marked=equity[-1][1] if equity else cash,
                 cash_floor=cash/1000-1, resolved=not positions,
                 cash=cash, positions=positions, equity=equity, trades=trades,

@@ -17,3 +17,9 @@ and a zero spending cap before dispatch. Runner files expire with the job.
 
 See [architecture and protocol](PROTOCOL.md) and [evidence](EVIDENCE.md).
 No strategy has been validated.
+
+## Phase 2
+
+Read [pilot findings](REVIEW.md) and [the fixed study design](PHASE2.md).
+These supersede the original simulation defaults. All studied entry policies
+lost money on development data. No independent validation or promotion.

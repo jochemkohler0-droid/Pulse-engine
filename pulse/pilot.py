@@ -107,6 +107,8 @@ def evaluate(panel, rules, batch, strategy, policy, costs, hits, negatives):
                 entries=len(buys),entry_clusters=clusters(t for t,_ in buys),
                 missed_entries=sum(map(len,orders.values()))-len(buys),
                 stale=result["stale_minutes"],exit_gaps=result["exit_gaps"],
+                dust_count=len(result["dust"]),
+                dust_mark_eur=round(sum(x[-1] for x in result["dust"]),4),
                 residual=len(result["positions"]),drawdown_pct=round(result["drawdown"]*100,4),
                 marked_pct=round((result["marked"]-1000)/10,4),
                 floor_pct=round(pnl/10,4),
