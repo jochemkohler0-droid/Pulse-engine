@@ -33,7 +33,7 @@ def book(row, market):
     return bids, asks
 
 
-def flow(row):
+def flow(row, minutes=1):
     end = row["received"]//1_000_000
     trades = {}
     for trade in row["data"]:
@@ -42,13 +42,13 @@ def flow(row):
     totals = {"buy":D(0),"sell":D(0)}
     count = 0
     for trade in trades.values():
-        if end-60000 <= trade["timestamp"] < end:
+        if end-60000*minutes <= trade["timestamp"] < end:
             totals[trade["side"]] += D(trade["amount"])*D(trade["price"])
             count += 1
     total = sum(totals.values())
     return dict(observed=count,buy_eur=round(totals["buy"],2),sell_eur=round(totals["sell"],2),
                 imbalance=round((totals["buy"]-totals["sell"])/total,4) if total else None,
-                spans_start=any(t["timestamp"] < end-60000 for t in trades.values()))
+                spans_start=any(t["timestamp"] < end-60000*minutes for t in trades.values()))
 
 
 def walk(levels, limit, buy, decimals):

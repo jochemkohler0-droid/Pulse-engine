@@ -71,3 +71,5 @@ neutral controls at equal size. Require coverage and timing checks before
 classifying any missing tape as inactive. Keep the validation holdout closed.
 
 [All estimates](phase3.csv) · [Capture hashes](phase3-manifest.json)
+
+See [new public observations and duration checks](OBSERVATIONS.md) for the 21 December extension. The original pilot above remains unchanged.
