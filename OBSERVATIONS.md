@@ -86,3 +86,5 @@ contains all contrasts. 56 local tests passed. They check software only.
 Next preserve the fixed cohort and pair these entries with later completed
 candles after 24 hours, retaining missing endpoints and distinguishing
 price-only checks from depth estimates. No test data or trading access.
+
+[21 December afternoon replication and synchronized stream](DEC21-PM.md)

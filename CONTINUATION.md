@@ -45,3 +45,11 @@ groups. Keep results descriptive. Do not assume the small sample supplies
 hypotheses under the protocol. Without evidence of an exploitable edge do
 not progress to paper trading. Record abandoned ideas and unresolved
 limitations. Never automatically merge, unlock test data or deploy.
+
+## Separate extension follow-up
+
+Keep cohort unchanged. See DEC21-PM.md and STREAM.md. After each panel
+has matured for 24 hours plus eight minutes, run python -m pulse.mature
+with the corresponding numeric ID 1797824804833948633 or 1797864416013669347
+once, checking registry first. Report missingness, capacity, signal
+contrasts and proxy limitations. Raw files are local. No test access.
