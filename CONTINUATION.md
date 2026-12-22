@@ -53,3 +53,5 @@ has matured for 24 hours plus eight minutes, run python -m pulse.mature
 with the corresponding numeric ID 1797824804833948633 or 1797864416013669347
 once, checking registry first. Report missingness, capacity, signal
 contrasts and proxy limitations. Raw files are local. No test access.
+
+Include the December 22 panel 1797904005464030665 under the same delayed rule. The standalone 13 December pilot tape audit is complete. See DEC22.md.

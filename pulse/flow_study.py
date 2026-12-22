@@ -50,6 +50,8 @@ def features(folder, k, minutes=1):
                      spread=spread<=5,volatility=rms>=5,
                      divergence=sum(signed)>0 and prices[-1]<=prices[0])
         flags["joint"] = flags["flow"] and flags["book"]
+        flags["flow_acceleration_price"] = (flags["flow"] and flags["acceleration"]
+                                            and prices[-1] > prices[0])
     return dict(**summary,flags=flags,spread=spread,bid_eur=b,ask_eur=a,
                 ask_change=a-depth(old),signed_halves=signed,rms=rms,
                 book_imbalance=(b-a)/(b+a),signal_received=signal["received"])

@@ -10,7 +10,7 @@ from .extension import ASSETS
 from .flow_study import features
 from .validation import register
 
-PANELS = ("1797824804833948633","1797864416013669347")
+PANELS = ("1797824804833948633","1797864416013669347","1797904005464030665")
 DURATIONS = (15,30,60,240,1440)
 
 
