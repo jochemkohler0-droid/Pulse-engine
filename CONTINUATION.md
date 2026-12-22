@@ -58,6 +58,9 @@ Include the December 22 panel 1797904005464030665 under the same delayed rule. T
 
 December 21 morning panel 1797824804833948633 completed both delayed
 and trade checks in DEC22-NOON.md. Do not rerun. For later mature panels
-1797864416013669347, 1797904005464030665 and 1797943601170585196 use
+1797904005464030665, 1797943601170585196 and 1797983188473088770 use
 python -m pulse.mature ID and python -m pulse.exit_audit ID once each,
 checking registry first. Keep the fixed 30-attempt cohort separate.
+
+December 21 afternoon 1797864416013669347 completed both checks. See DEC22-LATE.md.
+Wait until 24h plus eight minutes for each remaining panel. Attempt 22 recorded.
