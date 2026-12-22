@@ -55,3 +55,9 @@ once, checking registry first. Report missingness, capacity, signal
 contrasts and proxy limitations. Raw files are local. No test access.
 
 Include the December 22 panel 1797904005464030665 under the same delayed rule. The standalone 13 December pilot tape audit is complete. See DEC22.md.
+
+December 21 morning panel 1797824804833948633 completed both delayed
+and trade checks in DEC22-NOON.md. Do not rerun. For later mature panels
+1797864416013669347, 1797904005464030665 and 1797943601170585196 use
+python -m pulse.mature ID and python -m pulse.exit_audit ID once each,
+checking registry first. Keep the fixed 30-attempt cohort separate.

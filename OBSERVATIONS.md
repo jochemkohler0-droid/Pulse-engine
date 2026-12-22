@@ -90,3 +90,5 @@ price-only checks from depth estimates. No test data or trading access.
 [21 December afternoon replication and synchronized stream](DEC21-PM.md)
 
 [22 December stream and longer exit audit](DEC22.md)
+
+[22 December noon replication and delayed outcomes](DEC22-NOON.md)
