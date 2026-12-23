@@ -94,3 +94,5 @@ price-only checks from depth estimates. No test data or trading access.
 [22 December noon replication and delayed outcomes](DEC22-NOON.md)
 
 [22 December late replication and sale timing](DEC22-LATE.md)
+
+[23 December outage and permutation check](DEC23.md)
