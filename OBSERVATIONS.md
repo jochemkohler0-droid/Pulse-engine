@@ -98,3 +98,5 @@ price-only checks from depth estimates. No test data or trading access.
 [23 December outage and permutation check](DEC23.md)
 
 [December 23 evening stream and delayed checks](DEC23-PM.md)
+
+[December 24 delayed controls and outage](DEC24.md)
