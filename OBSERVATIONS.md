@@ -100,3 +100,5 @@ price-only checks from depth estimates. No test data or trading access.
 [December 23 evening stream and delayed checks](DEC23-PM.md)
 
 [December 24 delayed controls and outage](DEC24.md)
+
+[December 24 evening short-horizon cost check](DEC24-PM.md)
