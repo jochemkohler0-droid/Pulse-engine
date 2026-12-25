@@ -1,0 +1,204 @@
+{
+  "eligible": {
+    "n": 12,
+    "gross": 6.0684166666666615,
+    "net": -43.837250000000004,
+    "stress": -63.837250000000004,
+    "wins": 0
+  },
+  "known": {
+    "n": 12,
+    "gross": 6.0684166666666615,
+    "net": -43.837250000000004,
+    "stress": -63.837250000000004,
+    "wins": 0
+  },
+  "flips": {
+    "n": 9,
+    "gross": 5.691555555555552,
+    "net": -44.21222222222222,
+    "stress": -64.21222222222222,
+    "wins": 0
+  },
+  "high": {
+    "n": 6,
+    "gross": 0.9033333333333312,
+    "net": -48.97666666666667,
+    "stress": -68.97666666666667,
+    "wins": 0
+  },
+  "both": {
+    "n": 0,
+    "gross": null,
+    "net": null,
+    "stress": null,
+    "wins": 0
+  },
+  "joint": {
+    "n": 1,
+    "gross": -3.365,
+    "net": -53.224,
+    "stress": -73.22399999999999,
+    "wins": 0
+  },
+  "highAfterSales": {
+    "n": 5,
+    "gross": -1.9242000000000012,
+    "net": -51.79,
+    "stress": -71.78999999999999,
+    "wins": 0
+  },
+  "highAfterBuying": {
+    "n": 1,
+    "gross": 15.041,
+    "net": -34.91,
+    "stress": -54.91,
+    "wins": 0
+  },
+  "rows": [
+    {
+      "k": "ETH-EUR",
+      "prior": 129,
+      "side": 1,
+      "now": -1,
+      "flow": false,
+      "five": false,
+      "joint": false,
+      "gross": 24.679,
+      "net": -25.319,
+      "stress": -45.319
+    },
+    {
+      "k": "SOL-EUR",
+      "prior": 119,
+      "side": 1,
+      "now": -1,
+      "flow": false,
+      "five": false,
+      "joint": false,
+      "gross": 24.844,
+      "net": -25.156,
+      "stress": -45.156
+    },
+    {
+      "k": "XRP-EUR",
+      "prior": 102,
+      "side": 1,
+      "now": -1,
+      "flow": false,
+      "five": false,
+      "joint": false,
+      "gross": 30.371,
+      "net": -19.656,
+      "stress": -39.656
+    },
+    {
+      "k": "ETH-EUR",
+      "prior": 26,
+      "side": -1,
+      "now": 1,
+      "flow": true,
+      "five": false,
+      "joint": false,
+      "gross": 32.208,
+      "net": -17.828,
+      "stress": -37.828
+    },
+    {
+      "k": "SOL-EUR",
+      "prior": 23,
+      "side": 1,
+      "now": 1,
+      "flow": true,
+      "five": false,
+      "joint": false,
+      "gross": 15.041,
+      "net": -34.91,
+      "stress": -54.91
+    },
+    {
+      "k": "XRP-EUR",
+      "prior": 23,
+      "side": -1,
+      "now": 1,
+      "flow": true,
+      "five": false,
+      "joint": false,
+      "gross": 19.988,
+      "net": -29.987,
+      "stress": -49.986999999999995
+    },
+    {
+      "k": "ETH-EUR",
+      "prior": 53,
+      "side": -1,
+      "now": -1,
+      "flow": false,
+      "five": false,
+      "joint": false,
+      "gross": 10.594,
+      "net": -39.334,
+      "stress": -59.334
+    },
+    {
+      "k": "SOL-EUR",
+      "prior": 57,
+      "side": -1,
+      "now": 1,
+      "flow": true,
+      "five": false,
+      "joint": true,
+      "gross": -3.365,
+      "net": -53.224,
+      "stress": -73.22399999999999
+    },
+    {
+      "k": "XRP-EUR",
+      "prior": 58,
+      "side": -1,
+      "now": -1,
+      "flow": false,
+      "five": false,
+      "joint": false,
+      "gross": -4.038,
+      "net": -53.893,
+      "stress": -73.893
+    },
+    {
+      "k": "ETH-EUR",
+      "prior": 40,
+      "side": -1,
+      "now": 1,
+      "flow": true,
+      "five": false,
+      "joint": false,
+      "gross": -19.401,
+      "net": -69.18,
+      "stress": -89.18
+    },
+    {
+      "k": "SOL-EUR",
+      "prior": 43,
+      "side": -1,
+      "now": 1,
+      "flow": true,
+      "five": false,
+      "joint": false,
+      "gross": -39.051,
+      "net": -88.731,
+      "stress": -108.731
+    },
+    {
+      "k": "XRP-EUR",
+      "prior": 44,
+      "side": -1,
+      "now": 1,
+      "flow": false,
+      "five": false,
+      "joint": false,
+      "gross": -19.049,
+      "net": -68.829,
+      "stress": -88.829
+    }
+  ]
+}
