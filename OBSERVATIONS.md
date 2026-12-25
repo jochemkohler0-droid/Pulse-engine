@@ -102,3 +102,5 @@ price-only checks from depth estimates. No test data or trading access.
 [December 24 delayed controls and outage](DEC24.md)
 
 [December 24 evening short-horizon cost check](DEC24-PM.md)
+
+[December 25 exit proxy agreement and runtime status](DEC25.md)
