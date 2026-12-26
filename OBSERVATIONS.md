@@ -106,3 +106,5 @@ price-only checks from depth estimates. No test data or trading access.
 [December 25 exit proxy agreement and runtime status](DEC25.md)
 
 [December 25 evening pressure persistence](DEC25-PM.md)
+
+[December 26 recovery and delayed evidence](DEC26.md)

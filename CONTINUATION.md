@@ -57,13 +57,12 @@ contrasts and proxy limitations. Raw files are local. No test access.
 Include the December 22 panel 1797904005464030665 under the same delayed rule. The standalone 13 December pilot tape audit is complete. See DEC22.md.
 
 December 21 morning panel 1797824804833948633 completed both delayed
-and trade checks in DEC22-NOON.md. Do not rerun. For later mature panels
-1797983188473088770 use
-python -m pulse.mature ID and python -m pulse.exit_audit ID once each,
-checking registry first. Keep the fixed 30-attempt cohort separate.
+and trade checks in DEC22-NOON.md. Do not rerun. The December 22 late panel 1797983188473088770 completed both checks and sale timing in DEC26.md. All five delayed panels are complete. Do not repeat.
 
 December 21 afternoon 1797864416013669347 completed both checks. See DEC22-LATE.md.
 Wait until 24h plus eight minutes for each remaining panel. Attempt 22 recorded.
 
 December 22 morning and noon checks completed including sale timing. See DEC23-PM.md.
 Attempt 23 rejected before markets response. Check public network access before starting the next capture. Preserve the six-hour minimum.
+
+Attempt 24 recorded December 26. Preflight public time with approved network access before attempt 25. Preserve six-hour spacing and blind through 30. See DEC26.md.
