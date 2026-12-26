@@ -66,3 +66,5 @@ December 22 morning and noon checks completed including sale timing. See DEC23-P
 Attempt 23 rejected before markets response. Check public network access before starting the next capture. Preserve the six-hour minimum.
 
 Attempt 24 recorded December 26. Preflight public time with approved network access before attempt 25. Preserve six-hour spacing and blind through 30. See DEC26.md.
+
+Attempt 25 recorded December 26 afternoon. See DEC26-PM.md. Preflight public time before attempt 26 and keep cohort sealed through 30.
