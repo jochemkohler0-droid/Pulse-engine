@@ -23,12 +23,14 @@ def apply(side,changes):
             side.pop(p,None)
 
 
-def replay(messages,k,rule):
+def replay(messages,k,rule,*,delay_ms=250):
+    if delay_ms not in (250,1000):
+        raise ValueError("Unregistered delay")
     ack = messages[0]
     if any(k not in ack["data"]["subscriptions"][c] for c in ("book","trades")):
         raise ValueError("Subscription incomplete")
     decision = ack["received"]+75*S
-    entry = decision+S//4
+    entry = decision+delay_ms*1_000_000
     if messages[-1]["received"]<entry+60*S:
         raise ValueError("Stream truncated")
     buys = {}

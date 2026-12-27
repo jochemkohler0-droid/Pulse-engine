@@ -28,6 +28,12 @@ class Stream(unittest.TestCase):
         self.assertEqual(r["trade_count"],1)
         self.assertEqual(r["linked"],100)
         self.assertEqual(r["outcomes"][60]["gross_bp"],-100)
+        slower=replay(messages,k,rules,delay_ms=1000)
+        self.assertEqual(slower["entry_age_ms"],0)
+        self.assertEqual(r["entry_age_ms"],250)
+        self.assertEqual(slower["trade_count"],r["trade_count"])
+        with self.assertRaisesRegex(ValueError,"Unregistered"):
+            replay(messages,k,rules,delay_ms=-1)
         del messages[6]
         with self.assertRaisesRegex(ValueError,"Nonconsecutive"):
             replay(messages,k,rules)

@@ -70,3 +70,7 @@ Attempt 24 recorded December 26. Preflight public time with approved network acc
 Attempt 25 recorded December 26 afternoon. See DEC26-PM.md. Preflight public time before attempt 26 and keep cohort sealed through 30.
 
 Attempt 26 recorded. Preflight public time before 27. Preserve six-hour spacing and blindness through 30. DEC27-PLAN.md stream_exit completed 1798062385541017794. For 1798260375527331131, 1798299984671544815 and 1798339565495974177 run python -m pulse.stream_exit ID once each after entry plus 24h08m, checking registry first. See DEC27.md.
+
+December 26 morning stream_exit 1798260375527331131 completed. Remaining DEC27-PLAN.md IDs 1798299984671544815 and 1798339565495974177, once each after maturity.
+
+Attempt 27 recorded, see DEC27-PM.md. Preflight before attempt 28, six hours minimum. Keep cohort sealed through 30.
