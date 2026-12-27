@@ -110,3 +110,5 @@ price-only checks from depth estimates. No test data or trading access.
 [December 26 recovery and delayed evidence](DEC26.md)
 
 [December 26 afternoon stream and depth persistence](DEC26-PM.md)
+
+[December 27 early stream and executed sale checks](DEC27.md)

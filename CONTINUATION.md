@@ -68,3 +68,5 @@ Attempt 23 rejected before markets response. Check public network access before 
 Attempt 24 recorded December 26. Preflight public time with approved network access before attempt 25. Preserve six-hour spacing and blind through 30. See DEC26.md.
 
 Attempt 25 recorded December 26 afternoon. See DEC26-PM.md. Preflight public time before attempt 26 and keep cohort sealed through 30.
+
+Attempt 26 recorded. Preflight public time before 27. Preserve six-hour spacing and blindness through 30. DEC27-PLAN.md stream_exit completed 1798062385541017794. For 1798260375527331131, 1798299984671544815 and 1798339565495974177 run python -m pulse.stream_exit ID once each after entry plus 24h08m, checking registry first. See DEC27.md.
