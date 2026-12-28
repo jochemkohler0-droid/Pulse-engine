@@ -1,0 +1,2 @@
+30 recorded
+{'incomplete_executions': 0, 'within_market': {'matched': 3, 'difference_bp': -0.867416666666666}, 'simultaneous': {'matched': 2, 'difference_bp': 26.810000000000002}, 'rejected': 1}

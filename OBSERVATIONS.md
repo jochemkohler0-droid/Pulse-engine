@@ -118,3 +118,5 @@ price-only checks from depth estimates. No test data or trading access.
 [December 28 early observations and matched controls](DEC28.md)
 
 [December 28 midday and final delayed volume audit](DEC28-NOON.md)
+
+[Fixed 30-attempt endpoint and new cross-section](ENDPOINT.md)

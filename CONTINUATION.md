@@ -78,3 +78,5 @@ Attempt 27 recorded, see DEC27-PM.md. Preflight before attempt 28, six hours min
 Attempt 28 recorded. Preflight before 29. Keep six-hour minimum and seal through 30. December 26 afternoon stream_exit completed. Only 1798339565495974177 remains under DEC27-PLAN.md after 24h08m from entry. Check registry first. See DEC28.md.
 
 Attempt 29 recorded. All DEC27-PLAN.md sale checks completed. Preflight before 30 and respect six hours minimum. After the final attempt follow ENDPOINT-NOTES.md and the original protocol. pulse.cohort prints aggregate automatically on append at 30. Preserve that output. Never replace failures.
+
+CLOSED. The prospective 30-attempt cohort is complete. Do not append or rerun aggregate. See ENDPOINT.md. All DEC27-PLAN.md checks are complete. Next follow BREADTH.md exactly. Entry book receipt 1798498063109384497 ns. Check registry first. If eligible run python -m pulse.breadth exit once with approved network access, verify hashes, register comparison against frozen registry 14a831c0. Outside the 6–16 hour window record missing. Do not replace or rerank.
