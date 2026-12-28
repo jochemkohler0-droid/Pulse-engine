@@ -76,3 +76,5 @@ December 26 morning stream_exit 1798260375527331131 completed. Remaining DEC27-P
 Attempt 27 recorded, see DEC27-PM.md. Preflight before attempt 28, six hours minimum. Keep cohort sealed through 30.
 
 Attempt 28 recorded. Preflight before 29. Keep six-hour minimum and seal through 30. December 26 afternoon stream_exit completed. Only 1798339565495974177 remains under DEC27-PLAN.md after 24h08m from entry. Check registry first. See DEC28.md.
+
+Attempt 29 recorded. All DEC27-PLAN.md sale checks completed. Preflight before 30 and respect six hours minimum. After the final attempt follow ENDPOINT-NOTES.md and the original protocol. pulse.cohort prints aggregate automatically on append at 30. Preserve that output. Never replace failures.
