@@ -122,3 +122,5 @@ price-only checks from depth estimates. No test data or trading access.
 [Fixed 30-attempt endpoint and new cross-section](ENDPOINT.md)
 
 [December 29 frozen momentum comparison and new depth sample](DEC29.md)
+
+[December 29 evening depth comparison and concentration](DEC29-EVENING.md)
