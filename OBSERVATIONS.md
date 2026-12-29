@@ -120,3 +120,5 @@ price-only checks from depth estimates. No test data or trading access.
 [December 28 midday and final delayed volume audit](DEC28-NOON.md)
 
 [Fixed 30-attempt endpoint and new cross-section](ENDPOINT.md)
+
+[December 29 frozen momentum comparison and new depth sample](DEC29.md)
