@@ -124,3 +124,5 @@ price-only checks from depth estimates. No test data or trading access.
 [December 29 frozen momentum comparison and new depth sample](DEC29.md)
 
 [December 29 evening depth comparison and concentration](DEC29-EVENING.md)
+
+[December 30 momentum replication and four-position plan](DEC30.md)

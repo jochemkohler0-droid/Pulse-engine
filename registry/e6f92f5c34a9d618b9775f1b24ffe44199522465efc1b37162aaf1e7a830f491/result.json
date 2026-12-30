@@ -1,0 +1,1 @@
+{"BANANA-EUR": {"n": 5, "net_bp": 413.3604, "benchmark_bp": 104.2597107692308, "allocations": 35490, "at_least_as_high": 381}, "none": {"n": 6, "net_bp": 1066.7873333333334, "benchmark_bp": 266.8230309523809, "allocations": 165620, "at_least_as_high": 381}}
