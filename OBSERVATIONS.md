@@ -126,3 +126,5 @@ price-only checks from depth estimates. No test data or trading access.
 [December 29 evening depth comparison and concentration](DEC29-EVENING.md)
 
 [December 30 momentum replication and four-position plan](DEC30.md)
+
+[December 30 four-slot period one](DEC30-EVENING.md)
