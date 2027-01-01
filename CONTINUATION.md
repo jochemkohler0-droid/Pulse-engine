@@ -96,3 +96,5 @@ Follow the H-MOM-0/1/2 addendum in PROTOCOL.md alongside all existing frozen FOU
 FOUR-SLOT period 2 entry 5f1b73ef verified. First eligible run Dec 31 22:47:25 through Jan 1 08:47:24 UTC use python -m pulse.four_slot 2 exit once after registry, hashes and time preflight. Then python -m pulse.four_slot 2 evaluate and python -m pulse.slot_cash 2. Preserve expired windows. Historical track: read DEC31-PM.md and HMOM90.md. Conditional plan fcdd4717. No historical acquisition until old exclusion dates and storage or absence confirmed. No repeat of H-MOM-0 probe.
 
 Period 2 closed (JAN01.md). Next separate run after time and registry preflight use python -m pulse.four_slot 3 entry once per FOUR-SLOT.md. H-MOM remains blocked per DEC31-PM.md. Do not repeat metadata audit 7407f22d.
+
+Period 3 entry 935983ec verified. Read JAN01-PM.md. First eligible existing run Jan 1 20:47:15 to Jan 2 06:47:14 UTC after time and hash checks use python -m pulse.four_slot 3 exit once, then python -m pulse.four_slot 3 evaluate and python -m pulse.slot_cash 3. Preserve missed windows. Complete FOUR-SLOT.md endpoint sensitivities. H-MOM conditional per HMOM90.md.
