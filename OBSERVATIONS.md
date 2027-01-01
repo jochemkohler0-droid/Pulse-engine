@@ -132,3 +132,5 @@ price-only checks from depth estimates. No test data or trading access.
 [December 31 preflight outage and accounting check](DEC31.md)
 
 [December 31 period two and historical boundary audit](DEC31-PM.md)
+
+January 1 UTC. See JAN01.md for period 2 exit and historical rule audit.
