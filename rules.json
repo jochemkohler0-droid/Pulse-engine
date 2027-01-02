@@ -1,0 +1,62 @@
+{
+  "AAVE-EUR": {
+    "base_min": 0.06001891,
+    "decimals": 8,
+    "minimum": 5.0,
+    "tick": 0.01
+  },
+  "ADA-EUR": {
+    "base_min": 43.023293,
+    "decimals": 6,
+    "minimum": 5.0,
+    "tick": 1e-05
+  },
+  "BTC-EUR": {
+    "base_min": 0.00011272,
+    "decimals": 8,
+    "minimum": 5.0,
+    "tick": 1.0
+  },
+  "DOT-EUR": {
+    "base_min": 9.84218967,
+    "decimals": 8,
+    "minimum": 5.0,
+    "tick": 0.0001
+  },
+  "ETH-EUR": {
+    "base_min": 0.00373729,
+    "decimals": 8,
+    "minimum": 5.0,
+    "tick": 0.01
+  },
+  "GRT-EUR": {
+    "base_min": 369.56963746,
+    "decimals": 8,
+    "minimum": 5.0,
+    "tick": 1e-06
+  },
+  "ICNT-EUR": {
+    "base_min": 18.17156,
+    "decimals": 5,
+    "minimum": 5.0,
+    "tick": 1e-05
+  },
+  "LINK-EUR": {
+    "base_min": 0.7479947,
+    "decimals": 8,
+    "minimum": 5.0,
+    "tick": 0.0001
+  },
+  "SOL-EUR": {
+    "base_min": 0.09540776,
+    "decimals": 8,
+    "minimum": 5.0,
+    "tick": 0.001
+  },
+  "XRP-EUR": {
+    "base_min": 7.010879,
+    "decimals": 6,
+    "minimum": 5.0,
+    "tick": 1e-05
+  }
+}

@@ -1,0 +1,1147 @@
+{
+  "15": {
+    "all": {
+      "n": 12,
+      "capacity": 1,
+      "wins": 2,
+      "gross": 22.548165898142003,
+      "net": -42.39844609459041,
+      "stress": -67.32984708083386
+    },
+    "missing": 0,
+    "contrasts": {
+      "1m_acceleration": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_book": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -64.05749955695761,
+          -72.62582130974305,
+          -64.05749955695761
+        ]
+      },
+      "1m_depth": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_divergence": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -64.05749955695761,
+          -72.62582130974305,
+          -64.05749955695761
+        ]
+      },
+      "1m_flow": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -64.05749955695761,
+          -72.62582130974305,
+          -64.05749955695761
+        ]
+      },
+      "1m_flow_acceleration_price": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_joint": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -64.05749955695761,
+          -72.62582130974305,
+          -64.05749955695761
+        ]
+      },
+      "1m_persistent": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -42.79017986101419,
+          -52.78066144697798,
+          -47.03040225851218
+        ]
+      },
+      "1m_refill_proxy": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -69.44613419144763,
+          -72.62582130974305,
+          -64.05749955695761
+        ]
+      },
+      "1m_spread": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_turnover": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -58.36323690947442,
+          -52.78066144697798,
+          -47.03040225851218
+        ]
+      },
+      "1m_volatility": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_acceleration": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -41.22329520158674,
+          -45.5967821198866,
+          -42.900388770865106
+        ]
+      },
+      "5m_book": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -64.05749955695761,
+          -72.62582130974305,
+          -64.05749955695761
+        ]
+      },
+      "5m_depth": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_divergence": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -66.5334299419107,
+          -58.25806265556029,
+          -55.797472581663456
+        ]
+      },
+      "5m_flow": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -66.5334299419107,
+          -58.25806265556029,
+          -55.797472581663456
+        ]
+      },
+      "5m_flow_acceleration_price": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_joint": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_persistent": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -66.5334299419107,
+          -58.25806265556029,
+          -55.797472581663456
+        ]
+      },
+      "5m_refill_proxy": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -64.46724594197818,
+          -65.44194198265167,
+          -59.08893928467135
+        ]
+      },
+      "5m_spread": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_turnover": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_volatility": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "30": {
+    "all": {
+      "n": 12,
+      "capacity": 1,
+      "wins": 2,
+      "gross": 18.846421903664552,
+      "net": -46.076202603358524,
+      "stress": -70.99839538602419
+    },
+    "missing": 0,
+    "contrasts": {
+      "1m_acceleration": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_book": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -86.16172564270386,
+          -77.83184180744566,
+          -86.16172564270386
+        ]
+      },
+      "1m_depth": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_divergence": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -86.16172564270386,
+          -77.83184180744566,
+          -86.16172564270386
+        ]
+      },
+      "1m_flow": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -86.16172564270386,
+          -77.83184180744566,
+          -86.16172564270386
+        ]
+      },
+      "1m_flow_acceleration_price": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_joint": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -86.16172564270386,
+          -77.83184180744566,
+          -86.16172564270386
+        ]
+      },
+      "1m_persistent": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -63.436842429093474,
+          -64.88551813913834,
+          -66.63302338440147
+        ]
+      },
+      "1m_refill_proxy": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -63.203561571190114,
+          -77.83184180744566,
+          -86.16172564270386
+        ]
+      },
+      "1m_spread": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_turnover": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -65.6024323210505,
+          -64.88551813913834,
+          -66.63302338440147
+        ]
+      },
+      "1m_volatility": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_acceleration": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -47.12582900388729,
+          -54.786162127148934,
+          -53.1614718264567
+        ]
+      },
+      "5m_book": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -86.16172564270386,
+          -77.83184180744566,
+          -86.16172564270386
+        ]
+      },
+      "5m_depth": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_divergence": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -66.5334299419107,
+          -57.633129783466835,
+          -59.218622526814315
+        ]
+      },
+      "5m_flow": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -66.5334299419107,
+          -57.633129783466835,
+          -59.218622526814315
+        ]
+      },
+      "5m_flow_acceleration_price": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_joint": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_persistent": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -66.5334299419107,
+          -57.633129783466835,
+          -59.218622526814315
+        ]
+      },
+      "5m_refill_proxy": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -60.02197249149161,
+          -67.73248579545624,
+          -69.67235267347438
+        ]
+      },
+      "5m_spread": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_turnover": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_volatility": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "60": {
+    "all": {
+      "n": 12,
+      "capacity": 0,
+      "wins": 3,
+      "gross": 40.15246183591457,
+      "net": -24.908226872513893,
+      "stress": -49.88341909366553
+    },
+    "missing": 0,
+    "contrasts": {
+      "1m_acceleration": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_book": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -87.09047463790421,
+          -92.71003787644486,
+          -87.09047463790421
+        ]
+      },
+      "1m_depth": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_divergence": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -87.09047463790421,
+          -92.71003787644486,
+          -87.09047463790421
+        ]
+      },
+      "1m_flow": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -87.09047463790421,
+          -92.71003787644486,
+          -87.09047463790421
+        ]
+      },
+      "1m_flow_acceleration_price": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_joint": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -87.09047463790421,
+          -92.71003787644486,
+          -87.09047463790421
+        ]
+      },
+      "1m_persistent": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -18.390714773302562,
+          -26.02641835168062,
+          -14.067096187412865
+        ]
+      },
+      "1m_refill_proxy": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -76.63235151011527,
+          -92.71003787644486,
+          -87.09047463790421
+        ]
+      },
+      "1m_spread": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_turnover": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -31.963037672620985,
+          -26.02641835168062,
+          -14.067096187412865
+        ]
+      },
+      "1m_volatility": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_acceleration": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          14.83697259765049,
+          6.842666281266508,
+          20.03560849219044
+        ]
+      },
+      "5m_book": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -87.09047463790421,
+          -92.71003787644486,
+          -87.09047463790421
+        ]
+      },
+      "5m_depth": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_divergence": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -32.74820348517671,
+          -26.971868610550604,
+          -18.8850652786976
+        ]
+      },
+      "5m_flow": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -32.74820348517671,
+          -26.971868610550604,
+          -18.8850652786976
+        ]
+      },
+      "5m_flow_acceleration_price": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_joint": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_persistent": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -32.74820348517671,
+          -26.971868610550604,
+          -18.8850652786976
+        ]
+      },
+      "5m_refill_proxy": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -53.823810893296184,
+          -59.84095324349773,
+          -55.58708790557088
+        ]
+      },
+      "5m_spread": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_turnover": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_volatility": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "240": {
+    "all": {
+      "n": 12,
+      "capacity": 0,
+      "wins": 1,
+      "gross": -5.379691854005645,
+      "net": -70.14532993559327,
+      "stress": -95.00725950510899
+    },
+    "missing": 0,
+    "contrasts": {
+      "1m_acceleration": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_book": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -21.335045777780557,
+          -43.215612881634115,
+          -21.335045777780557
+        ]
+      },
+      "1m_depth": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_divergence": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -21.335045777780557,
+          -43.215612881634115,
+          -21.335045777780557
+        ]
+      },
+      "1m_flow": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -21.335045777780557,
+          -43.215612881634115,
+          -21.335045777780557
+        ]
+      },
+      "1m_flow_acceleration_price": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_joint": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -21.335045777780557,
+          -43.215612881634115,
+          -21.335045777780557
+        ]
+      },
+      "1m_persistent": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -102.71065751478126,
+          -116.06179186692343,
+          -107.3029952313312
+        ]
+      },
+      "1m_refill_proxy": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -25.385185581024984,
+          -43.215612881634115,
+          -21.335045777780557
+        ]
+      },
+      "1m_spread": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_turnover": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -107.37594210049967,
+          -116.06179186692343,
+          -107.3029952313312
+        ]
+      },
+      "1m_volatility": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_acceleration": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -69.79171047844264,
+          -99.03118251654465,
+          -127.68526779328077
+        ]
+      },
+      "5m_book": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -21.335045777780557,
+          -43.215612881634115,
+          -21.335045777780557
+        ]
+      },
+      "5m_depth": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_divergence": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -19.051115368946547,
+          -9.154394180876565,
+          -62.09959090167971
+        ]
+      },
+      "5m_flow": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -19.051115368946547,
+          -9.154394180876565,
+          -62.09959090167971
+        ]
+      },
+      "5m_flow_acceleration_price": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_joint": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_persistent": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -19.051115368946547,
+          -9.154394180876565,
+          -62.09959090167971
+        ]
+      },
+      "5m_refill_proxy": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          -4.033490700749988,
+          -26.18500353125534,
+          -12.770539682311066
+        ]
+      },
+      "5m_spread": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_turnover": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_volatility": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "1440": {
+    "all": {
+      "n": 11,
+      "capacity": 0,
+      "wins": 6,
+      "gross": 132.1231117757056,
+      "net": 66.46644866860184,
+      "stress": 41.262476588810415
+    },
+    "missing": 1,
+    "contrasts": {
+      "1m_acceleration": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_book": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          296.4828603794811,
+          314.0323591295117,
+          296.4828603794811
+        ]
+      },
+      "1m_depth": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_divergence": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          296.4828603794811,
+          314.0323591295117,
+          296.4828603794811
+        ]
+      },
+      "1m_flow": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          296.4828603794811,
+          314.0323591295117,
+          296.4828603794811
+        ]
+      },
+      "1m_flow_acceleration_price": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_joint": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          296.4828603794811,
+          314.0323591295117,
+          296.4828603794811
+        ]
+      },
+      "1m_persistent": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          230.91584223481175,
+          235.12368422897464,
+          229.61191403077507
+        ]
+      },
+      "1m_refill_proxy": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          345.7575331093854,
+          314.0323591295117,
+          296.4828603794811
+        ]
+      },
+      "1m_spread": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "1m_turnover": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          243.15638466124335,
+          235.12368422897464,
+          229.61191403077507
+        ]
+      },
+      "1m_volatility": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_acceleration": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          52.64209213373616,
+          -4.38875404037401,
+          -35.29809050033694
+        ]
+      },
+      "5m_book": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          296.4828603794811,
+          314.0323591295117,
+          296.4828603794811
+        ]
+      },
+      "5m_depth": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_divergence": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -204.18362013021718,
+          -164.99251740918558,
+          -233.3371486827429
+        ]
+      },
+      "5m_flow": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -204.18362013021718,
+          -164.99251740918558,
+          -233.3371486827429
+        ]
+      },
+      "5m_flow_acceleration_price": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_joint": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_persistent": {
+        "panels": 1,
+        "missing": 0,
+        "means": [
+          -204.18362013021718,
+          -164.99251740918558,
+          -233.3371486827429
+        ]
+      },
+      "5m_refill_proxy": {
+        "panels": 2,
+        "missing": 0,
+        "means": [
+          107.46866566848924,
+          74.51992086016305,
+          75.54294716540565
+        ]
+      },
+      "5m_spread": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_turnover": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      },
+      "5m_volatility": {
+        "panels": 0,
+        "missing": 0,
+        "means": [
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  }
+}

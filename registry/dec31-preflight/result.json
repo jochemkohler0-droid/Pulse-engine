@@ -1,0 +1,24 @@
+{
+  "preflight": "executor unavailable before time request",
+  "newObservations": 0,
+  "periodOneRecheck": {
+    "selected": {
+      "gross": 4.508874886767103,
+      "fees": 4.998803354235217,
+      "net": -0.4899284674681139,
+      "cash": 0.000001012831262414693,
+      "ending": 999.5100715325319,
+      "stress": -2.4899284654424516,
+      "wins": 2
+    },
+    "control": {
+      "gross": 27.25790428693611,
+      "fees": 5.055675061276753,
+      "net": 22.20222922565936,
+      "cash": 0.00017473783771038143,
+      "ending": 1022.2022292256594,
+      "stress": 20.202229575135036,
+      "wins": 1
+    }
+  }
+}

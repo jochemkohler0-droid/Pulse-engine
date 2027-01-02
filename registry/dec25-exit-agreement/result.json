@@ -1,0 +1,105 @@
+{
+  "all": {
+    "n": 60,
+    "missing": 1,
+    "noSales": 21,
+    "bar": 2,
+    "tape": 2,
+    "both": 1,
+    "paired": 38,
+    "signChanges": 4,
+    "medianAbsGap": 2.885829747162096
+  },
+  "byMinute": {
+    "15": {
+      "n": 12,
+      "missing": 0,
+      "noSales": 5,
+      "bar": 1,
+      "tape": 0,
+      "both": 0,
+      "paired": 7,
+      "signChanges": 2,
+      "medianAbsGap": 0.5036072195115295
+    },
+    "30": {
+      "n": 12,
+      "missing": 0,
+      "noSales": 5,
+      "bar": 1,
+      "tape": 1,
+      "both": 1,
+      "paired": 7,
+      "signChanges": 1,
+      "medianAbsGap": 6.816864378696536
+    },
+    "60": {
+      "n": 12,
+      "missing": 0,
+      "noSales": 4,
+      "bar": 0,
+      "tape": 1,
+      "both": 0,
+      "paired": 8,
+      "signChanges": 1,
+      "medianAbsGap": 4.036379678556118
+    },
+    "240": {
+      "n": 12,
+      "missing": 0,
+      "noSales": 2,
+      "bar": 0,
+      "tape": 0,
+      "both": 0,
+      "paired": 10,
+      "signChanges": 0,
+      "medianAbsGap": 0.9639437529499677
+    },
+    "1440": {
+      "n": 12,
+      "missing": 1,
+      "noSales": 5,
+      "bar": 0,
+      "tape": 0,
+      "both": 0,
+      "paired": 6,
+      "signChanges": 0,
+      "medianAbsGap": 3.4805347832875384
+    }
+  },
+  "supported": [
+    {
+      "panel": "1797864416013669347",
+      "asset": "ETH-EUR",
+      "h": 30,
+      "bar": true,
+      "tape": true,
+      "sales": 79,
+      "close": 23.296362747007304,
+      "sell": 10.369377220543257,
+      "gross": 75.66015756827684
+    },
+    {
+      "panel": "1797864416013669347",
+      "asset": "XRP-EUR",
+      "h": 15,
+      "bar": true,
+      "tape": false,
+      "sales": 32,
+      "close": -23.352400786622596,
+      "sell": -23.856008006134125,
+      "gross": 41.21154360498195
+    },
+    {
+      "panel": "1797904005464030665",
+      "asset": "ETH-EUR",
+      "h": 60,
+      "bar": false,
+      "tape": true,
+      "sales": 22,
+      "close": 96.55905118950426,
+      "sell": 85.13960505461166,
+      "gross": 150.91806036598575
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "eligible": [
+    0,
+    3,
+    2,
+    2,
+    3
+  ],
+  "assignments": 144,
+  "rows": [
+    {
+      "key": "rising",
+      "h": "10",
+      "clusters": 2,
+      "delta_bp": -0.53767,
+      "tail": 128,
+      "bonferroni20": 1
+    },
+    {
+      "key": "rising",
+      "h": "30",
+      "clusters": 2,
+      "delta_bp": -1.17308,
+      "tail": 128,
+      "bonferroni20": 1
+    },
+    {
+      "key": "rising",
+      "h": "60",
+      "clusters": 2,
+      "delta_bp": -0.52725,
+      "tail": 80,
+      "bonferroni20": 1
+    },
+    {
+      "key": "rising",
+      "h": "300",
+      "clusters": 2,
+      "delta_bp": 0.17275,
+      "tail": 80,
+      "bonferroni20": 1
+    },
+    {
+      "key": "accelerating",
+      "h": "10",
+      "clusters": 3,
+      "delta_bp": -0.56411,
+      "tail": 136,
+      "bonferroni20": 1
+    },
+    {
+      "key": "accelerating",
+      "h": "30",
+      "clusters": 3,
+      "delta_bp": -1.82056,
+      "tail": 136,
+      "bonferroni20": 1
+    },
+    {
+      "key": "accelerating",
+      "h": "60",
+      "clusters": 3,
+      "delta_bp": -0.7955,
+      "tail": 104,
+      "bonferroni20": 1
+    },
+    {
+      "key": "accelerating",
+      "h": "300",
+      "clusters": 3,
+      "delta_bp": 0.00367,
+      "tail": 80,
+      "bonferroni20": 1
+    },
+    {
+      "key": "persistent",
+      "h": "10",
+      "clusters": 3,
+      "delta_bp": -0.00883,
+      "tail": 84,
+      "bonferroni20": 1
+    },
+    {
+      "key": "persistent",
+      "h": "30",
+      "clusters": 3,
+      "delta_bp": 0.22289,
+      "tail": 60,
+      "bonferroni20": 1
+    },
+    {
+      "key": "persistent",
+      "h": "60",
+      "clusters": 3,
+      "delta_bp": -0.79783,
+      "tail": 108,
+      "bonferroni20": 1
+    },
+    {
+      "key": "persistent",
+      "h": "300",
+      "clusters": 3,
+      "delta_bp": 1.01283,
+      "tail": 48,
+      "bonferroni20": 1
+    },
+    {
+      "key": "selling_decline",
+      "h": "10",
+      "clusters": 1,
+      "delta_bp": 1.57,
+      "tail": 48,
+      "bonferroni20": 1
+    },
+    {
+      "key": "selling_decline",
+      "h": "30",
+      "clusters": 1,
+      "delta_bp": 4.92367,
+      "tail": 48,
+      "bonferroni20": 1
+    },
+    {
+      "key": "selling_decline",
+      "h": "60",
+      "clusters": 1,
+      "delta_bp": 8.095,
+      "tail": 48,
+      "bonferroni20": 1
+    },
+    {
+      "key": "selling_decline",
+      "h": "300",
+      "clusters": 1,
+      "delta_bp": 6.751,
+      "tail": 48,
+      "bonferroni20": 1
+    }
+  ]
+}

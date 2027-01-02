@@ -1,0 +1,32 @@
+{
+  "sha256": "2c78b81b3b10d1d638a7f73d652d3bc1ff6128b21cde21454b034def1ba5ba92",
+  "size": 1628728,
+  "first_receive_ns": 1798379174799906926,
+  "last_receive_ns": 1798379319752974621,
+  "markets": {
+    "ETH-EUR": {
+      "unique_books": 1444,
+      "trade_ids": 20,
+      "nonconsecutive": 0,
+      "first_ns": 1798379174838355284,
+      "last_ns": 1798379319696904792,
+      "median_receipt_lag_ms": 56.628578
+    },
+    "SOL-EUR": {
+      "unique_books": 1445,
+      "trade_ids": 14,
+      "nonconsecutive": 0,
+      "first_ns": 1798379174765676699,
+      "last_ns": 1798379319696904792,
+      "median_receipt_lag_ms": 56.595870500000004
+    },
+    "XRP-EUR": {
+      "unique_books": 1140,
+      "trade_ids": 26,
+      "nonconsecutive": 0,
+      "first_ns": 1798379174757251582,
+      "last_ns": 1798379319652647999,
+      "median_receipt_lag_ms": 56.325441
+    }
+  }
+}

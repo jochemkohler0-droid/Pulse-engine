@@ -1,0 +1,131 @@
+{
+  "latency": [
+    3.986100337,
+    7.746866875
+  ],
+  "results": {
+    "10": {
+      "all": {
+        "n": 15,
+        "positiveGross": 8,
+        "wins": 0,
+        "gross": 0.6164,
+        "net": -49.26173333333334,
+        "stress": -69.26173333333332,
+        "mfe": 0,
+        "mae": -50.96746666666668,
+        "bestGross": 6.351,
+        "bestNet": -43.556
+      },
+      "bestAsset": {
+        "n": 5,
+        "positiveGross": 4,
+        "wins": 0,
+        "gross": 1.6954,
+        "net": -48.188,
+        "stress": -68.18799999999999,
+        "mfe": 0,
+        "mae": -50.794200000000004,
+        "bestGross": 6.351,
+        "bestNet": -43.556
+      }
+    },
+    "30": {
+      "all": {
+        "n": 15,
+        "positiveGross": 8,
+        "wins": 0,
+        "gross": 0.6514666666666664,
+        "net": -49.22686666666666,
+        "stress": -69.22686666666667,
+        "mfe": 0,
+        "mae": -52.413133333333334,
+        "bestGross": 10.904,
+        "bestNet": -39.025
+      },
+      "bestAsset": {
+        "n": 5,
+        "positiveGross": 3,
+        "wins": 0,
+        "gross": 3.5061999999999998,
+        "net": -46.386199999999995,
+        "stress": -66.3862,
+        "mfe": 0,
+        "mae": -50.657599999999995,
+        "bestGross": 10.904,
+        "bestNet": -39.025
+      }
+    },
+    "60": {
+      "all": {
+        "n": 15,
+        "positiveGross": 10,
+        "wins": 0,
+        "gross": 2.2498,
+        "net": -47.636799999999994,
+        "stress": -67.6368,
+        "mfe": 0,
+        "mae": -53.171266666666675,
+        "bestGross": 12.277,
+        "bestNet": -37.66
+      },
+      "bestAsset": {
+        "n": 5,
+        "positiveGross": 4,
+        "wins": 0,
+        "gross": 6.397999999999999,
+        "net": -43.5092,
+        "stress": -63.5092,
+        "mfe": 0,
+        "mae": -50.663,
+        "bestGross": 12.277,
+        "bestNet": -37.66
+      }
+    },
+    "300": {
+      "all": {
+        "n": 15,
+        "positiveGross": 9,
+        "wins": 0,
+        "gross": 5.270599999999998,
+        "net": -44.631133333333324,
+        "stress": -64.63113333333332,
+        "mfe": 0,
+        "mae": -56.4142,
+        "bestGross": 32.208,
+        "bestNet": -17.828
+      },
+      "bestAsset": {
+        "n": 5,
+        "positiveGross": 4,
+        "wins": 0,
+        "gross": 11.875999999999998,
+        "net": -38.0586,
+        "stress": -58.0586,
+        "mfe": 0,
+        "mae": -53.984,
+        "bestGross": 32.208,
+        "bestNet": -17.828
+      }
+    }
+  },
+  "oracle": {
+    "n": 5,
+    "positiveGross": 5,
+    "wins": 0,
+    "gross": 15.740599999999997,
+    "net": -34.2132,
+    "stress": -54.21320000000001,
+    "mfe": 0,
+    "mae": -50.521,
+    "bestGross": 32.208,
+    "bestNet": -17.828
+  },
+  "panelBest": [
+    -44.646,
+    -19.656,
+    -17.828,
+    -39.334,
+    -49.602
+  ]
+}

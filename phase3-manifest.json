@@ -1,0 +1,40 @@
+{
+  "id": "1797150074167677831",
+  "plan": {
+    "markets": [
+      "BTC-EUR",
+      "LINK-EUR",
+      "ICNT-EUR"
+    ],
+    "rounds": 3,
+    "spacing_seconds": 60,
+    "depth": 100,
+    "tape_limit": 500,
+    "budgets": [
+      50,
+      250,
+      500,
+      1000
+    ],
+    "fee_bps": 25
+  },
+  "sha256": {
+    "0-BTC-EUR-flow.json": "86218cec2b8aa08e1e7194df5df87239af4acf71d5d0013b1fc611378824c295",
+    "0-BTC-EUR.json": "f6bbf8afcc2999394e20d687f1b2cc6e019cef32f0c3de50dd722d1a1f702e85",
+    "0-ICNT-EUR-flow.json": "9fd64c7a1aca8382a4f8eb7c639a838af46af7556763b21cedffcdce0b45d7c0",
+    "0-ICNT-EUR.json": "0b3260a762f51e06a3215190f66d58a5f1d76ead633f081aee3a89680d5f611d",
+    "0-LINK-EUR-flow.json": "7f01b0c6f905d65ee43246ee2b4ecb33ce235e6c38734abf42e3c900bff1e51f",
+    "0-LINK-EUR.json": "672e600b867b008d8d0c7f38d279a2bc3af6cc145473c538b47fb73cdcaf34ef",
+    "1-BTC-EUR-flow.json": "f4997990e752cc0f784cc979447dfd895b0df00bae99f5dda1947a0007473a67",
+    "1-BTC-EUR.json": "8ee4ca56b877043657713bd74a35003f49f7d39d73025644d8a295f0e20c8dbf",
+    "1-ICNT-EUR-flow.json": "5e4e04bb6fe1aa76e84d5c385b27ad445a17fe9a3d6205a32182968c03e301c5",
+    "1-ICNT-EUR.json": "29c86dbdd86495396c8b3f74982bb04b01a617780c6ff8f3b710463b1bf4afb6",
+    "1-LINK-EUR-flow.json": "b8e8db8031e9d3d5b05826aa1253e9291ac900dff636fd28cf63ea07900da6dd",
+    "1-LINK-EUR.json": "367050d4f9ad92daa9ec2b5255a831b0513e3c9c7fc9c90a19f5d8c6fc63e889",
+    "2-BTC-EUR.json": "e1b8701b96591cdd48b3f9f9c41ecbc0fea2070fd2ed6c3819f52e93cbea8b54",
+    "2-ICNT-EUR.json": "a2740b903bd18c92535d64d58027350bfd59bda45327e27214c8ed7837523bf6",
+    "2-LINK-EUR.json": "bd9f7e6bab213feddeab560ce2c22e26d70e01348a760a28ccf5854749b23af5",
+    "markets.json": "2bd32157b2e46f3c831a0bc6864df4e4bee55cae672e96dbafe745a6a7c76269",
+    "plan.json": "10aee0d3f13728551cd2a4e823451bb380884f0ae584b6a089da106f975d0b6a"
+  }
+}
