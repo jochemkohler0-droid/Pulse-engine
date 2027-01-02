@@ -136,3 +136,5 @@ price-only checks from depth estimates. No test data or trading access.
 January 1 UTC. See JAN01.md for period 2 exit and historical rule audit.
 
 January 1 PM UTC. See JAN01-PM.md for period 3 entry and timing.
+
+January 2 UTC. FOUR-SLOT closed. See JAN02.md and registry 782e2470.
