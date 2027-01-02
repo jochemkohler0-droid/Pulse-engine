@@ -138,3 +138,5 @@ January 1 UTC. See JAN01.md for period 2 exit and historical rule audit.
 January 1 PM UTC. See JAN01-PM.md for period 3 entry and timing.
 
 January 2 UTC. FOUR-SLOT closed. See JAN02.md and registry 782e2470.
+
+January 2 12:45 UTC. Cloud executor configuration capability query failed and command execution returned environment unavailable before public clock check. Zero observations or historical bars. No outcome or attempt. Last successful exit January 2 01:46 UTC, see JAN02.md. GitHub available for [prospective registration](registry/FLOW-LONG-01/plan.md) only. No verified free continuous host or Actions allowance. Existing bounded runs remain the collection route. No new evidence for legacy exclusion dates in PR discussion.

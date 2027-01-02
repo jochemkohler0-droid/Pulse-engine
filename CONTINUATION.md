@@ -100,3 +100,5 @@ Period 2 closed (JAN01.md). Next separate run after time and registry preflight 
 Period 3 entry 935983ec verified. Read JAN01-PM.md. First eligible existing run Jan 1 20:47:15 to Jan 2 06:47:14 UTC after time and hash checks use python -m pulse.four_slot 3 exit once, then python -m pulse.four_slot 3 evaluate and python -m pulse.slot_cash 3. Preserve missed windows. Complete FOUR-SLOT.md endpoint sensitivities. H-MOM conditional per HMOM90.md.
 
 FOUR-SLOT complete, do not repeat. Read JAN02.md. H-MOM conditional per HMOM90.md. Check for authoritative legacy boundaries before acquisition. While blocked prioritize fresh prospective public flow observations under a separate preregistration after reviewing prior closed studies. Never reopen cohorts.
+
+January 2 12:45 UTC. Executor unavailable before public clock check. No pending legs. Read registry/FLOW-LONG-01/plan.md before next prospective run. Verify endpoints and test collector offline before first request, freeze code hashes. Historical restrictions unchanged. Sync these connector-only additions into the local workspace without overwriting edits.
